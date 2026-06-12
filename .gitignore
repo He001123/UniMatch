@@ -1,0 +1,46 @@
+# Model weights and checkpoints
+pretrained/*.pth
+pretrained/*.pth.tar
+*.pth
+*.pth.tar
+
+# Keep the packaged GlueDataset_300 directory in this share, but do not
+# include large ad-hoc dataset workspaces.
+datasets/
+
+# Training outputs
+exp/
+checkpoints/
+output/
+training-logs/
+*.log
+events.out.tfevents*
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+*.so
+
+# Local environments
+venv/
+env/
+.env
+.venv
+anaconda3/
+
+# IDE and system files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Archives generated for transfer
+*.zip
+*.tar.gz
+*.rar
+.ipynb_checkpoints/
